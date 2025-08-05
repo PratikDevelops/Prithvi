@@ -1,0 +1,198 @@
+/* Modern Dashboard Layout with Fresh Color Scheme */
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.dashboard-header h1 {
+    color: #1d3557;
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+/* Grid Layout */
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .dashboard-content {
+        grid-template-columns: 1fr 2fr;
+    }
+}
+
+/* Form Styles */
+.form-section {
+    background: #f1faee;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.student-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #1d3557;
+}
+
+.form-group input,
+.form-group select {
+    padding: 0.9rem 1rem;
+    border: 1px solid #a8dadc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #457b9d;
+    box-shadow: 0 0 6px rgba(69, 123, 157, 0.3);
+}
+
+/* Buttons */
+button {
+    padding: 0.8rem 1.6rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.1s ease;
+    font-weight: 600;
+}
+
+button[type="submit"] {
+    background-color: #1d3557;
+    color: #f1faee;
+}
+
+button[type="submit"]:hover {
+    background-color: #457b9d;
+    transform: translateY(-1px);
+}
+
+.cancel-btn {
+    background-color: #adb5bd;
+    color: #ffffff;
+}
+
+.cancel-btn:hover {
+    background-color: #6c757d;
+    transform: translateY(-1px);
+}
+
+/* Student List */
+.student-list {
+    background: #f1faee;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    max-width: 100%;
+}
+
+.student-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.student-card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.student-card h3 {
+    margin-bottom: 0.75rem;
+    color: #1d3557;
+}
+
+.student-info p {
+    margin: 0.4rem 0;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.student-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+/* Action Buttons */
+.edit-btn {
+    background-color: #ffb703;
+    color: #212529;
+}
+
+.edit-btn:hover {
+    background-color: #faa307;
+}
+
+.delete-btn {
+    background-color: #e63946;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #d62828;
+}
+
+/* Loading / Empty States */
+.loading,
+.no-data {
+    text-align: center;
+    padding: 2rem;
+    color: #6c757d;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+/* Toast Customization */
+.Toastify__toast {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.Toastify__toast--success {
+    background: #38b000;
+    color: #fff;
+}
+
+.Toastify__toast--error {
+    background: #d00000;
+    color: #fff;
+}
+
+/* Utility */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
